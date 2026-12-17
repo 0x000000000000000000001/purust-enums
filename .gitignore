@@ -6,3 +6,8 @@
 output/
 output.bak/
 package-lock.json
+
+.spago/
+.cache/
+.DS_Store
+tmp/
